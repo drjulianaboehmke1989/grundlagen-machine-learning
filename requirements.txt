@@ -1,0 +1,20 @@
+# Woche 8 – Notebooks mit PyTorch (MNIST und vortrainiertes Bildmodell)
+# Installation im Terminal (im Ordner des Notebooks):  pip install -r requirements.txt
+# Einfacher ohne Installation: Notebook in Google Colab öffnen, dort ist alles vorinstalliert.
+# Getestet mit Python 3.11, torch 2.7 und torchvision 0.22 (nur CPU, keine Grafikkarte nötig).
+# Unter Linux lädt pip standardmäßig die große GPU-Version; kleiner ist die CPU-Version:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+# Anaconda unter Windows: Bricht der Kernel beim Import von torch ab, hilft die Zeile
+#   import os; os.environ["KMP_DUPLICATE_LIB_OK"] = "TRUE"   (steht bereits im MNIST-Notebook)
+
+torch>=2.2
+torchvision>=0.17     # nur für das vortrainierte Bildmodell (ResNet-18)
+numpy>=1.24
+matplotlib>=3.7
+scikit-learn>=1.3     # MNIST wird mit fetch_openml geladen
+scikit-image>=0.21    # Beispielbilder im Bildmodell-Notebook
+pillow>=9.4           # eigene Fotos im Bildmodell-Notebook
+
+# Zum Öffnen der Notebooks (entfällt in Anaconda, VS Code mit Jupyter-Erweiterung oder Google Colab)
+jupyterlab>=4.0
+ipykernel>=6.25
