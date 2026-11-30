@@ -1,7 +1,7 @@
 # Challenge-Daten: Täglicher Absatz eines Online-Modehändlers
 
 ## Szenario
-Ein Online-Modehändler plant Lager, Logistik und Personal für das Weihnachtsgeschäft. Am **31.10.2020 abends** soll eine Prognose für den **Absatz jedes einzelnen Tages vom 01.11.2020 bis 31.12.2020** (61 Tage) erstellt werden. In diesen Zeitraum fallen Black Friday, die Vorweihnachtszeit und die Feiertage.
+Ein Online-Modehändler plant Lager, Logistik und Personal für das Weihnachtsgeschäft. Am **31.10.2020 abends** soll eine Prognose für den **Absatz jedes einzelnen Tages vom 01.11.2020 bis 31.12.2020** (61 Tage) erstellt werden. In diesen Zeitraum fallen Black Friday, die Vorweihnachtszeit und die Feiertage. **Hinweis: es gibt inzwischen eine neue Aufgabenstellung**
 
 ## Prognoseaufgabe
 | | |
