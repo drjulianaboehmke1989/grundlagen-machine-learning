@@ -1,0 +1,15 @@
+# Challenge Onlinehandel – benötigte Pakete
+# Installation im Terminal (im Ordner der Challenge):  pip install -r requirements.txt
+# Getestet mit Python 3.11 und den unten genannten Mindestversionen (Anaconda 2023.09 + xgboost).
+# Wer Anaconda nutzt, hat bis auf xgboost bereits alles installiert:  pip install xgboost
+
+numpy>=1.24
+pandas>=2.0
+matplotlib>=3.7
+scikit-learn>=1.3
+statsmodels>=0.14
+xgboost>=2.0
+
+# Zum Öffnen der Notebooks (entfällt in Anaconda, VS Code mit Jupyter-Erweiterung oder Google Colab)
+jupyterlab>=4.0
+ipykernel>=6.25
